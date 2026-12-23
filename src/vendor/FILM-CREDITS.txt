@@ -1,0 +1,36 @@
+Silverroom 3.2 · film-data.js · CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0/
+Original spektrafilm profiles © 2026 Andrea Volpato https://github.com/andreavolpato/spektrafilm
+Additional B&W profile data © SpektraLab contributors https://spektralab.app/user_guide/
+Adapted by Silverroom. Sampled log-density curves, middle-gray balance, print mapping and aesthetic RGB adjustments. No upstream software included. No endorsement. See SPEKTRAFILM_LICENSE.txt.
+Kodak Portra 160 · https://github.com/JamesQiu2005/SpektraLab/blob/9eb06d8cedc3edeeb27d9cb3e47f73b101aa342b/engine/resources/profiles/kodak_portra_160.json
+Kodak Portra 400 · https://github.com/JamesQiu2005/SpektraLab/blob/9eb06d8cedc3edeeb27d9cb3e47f73b101aa342b/engine/resources/profiles/kodak_portra_400.json
+Kodak Portra 800 · https://github.com/JamesQiu2005/SpektraLab/blob/9eb06d8cedc3edeeb27d9cb3e47f73b101aa342b/engine/resources/profiles/kodak_portra_800.json
+Kodak Portra 800 Push +1 · https://github.com/JamesQiu2005/SpektraLab/blob/9eb06d8cedc3edeeb27d9cb3e47f73b101aa342b/engine/resources/profiles/kodak_portra_800_push1.json
+Kodak Portra 800 Push +2 · https://github.com/JamesQiu2005/SpektraLab/blob/9eb06d8cedc3edeeb27d9cb3e47f73b101aa342b/engine/resources/profiles/kodak_portra_800_push2.json
+Kodak Ektar 100 · https://github.com/JamesQiu2005/SpektraLab/blob/9eb06d8cedc3edeeb27d9cb3e47f73b101aa342b/engine/resources/profiles/kodak_ektar_100.json
+Kodak Gold 200 · https://github.com/JamesQiu2005/SpektraLab/blob/9eb06d8cedc3edeeb27d9cb3e47f73b101aa342b/engine/resources/profiles/kodak_gold_200.json
+Kodak UltraMax 400 · https://github.com/JamesQiu2005/SpektraLab/blob/9eb06d8cedc3edeeb27d9cb3e47f73b101aa342b/engine/resources/profiles/kodak_ultramax_400.json
+Fujifilm C200 · https://github.com/JamesQiu2005/SpektraLab/blob/9eb06d8cedc3edeeb27d9cb3e47f73b101aa342b/engine/resources/profiles/fujifilm_c200.json
+Fujifilm Pro 400H · https://github.com/JamesQiu2005/SpektraLab/blob/9eb06d8cedc3edeeb27d9cb3e47f73b101aa342b/engine/resources/profiles/fujifilm_pro_400h.json
+Fujifilm Superia X-Tra 400 · https://github.com/JamesQiu2005/SpektraLab/blob/9eb06d8cedc3edeeb27d9cb3e47f73b101aa342b/engine/resources/profiles/fujifilm_xtra_400.json
+CineStill 800T · https://github.com/JamesQiu2005/SpektraLab/blob/9eb06d8cedc3edeeb27d9cb3e47f73b101aa342b/engine/resources/profiles/kodak_vision3_500t.json (800T approximation from Vision3 500T, shifted exposure and balance)
+Fujifilm Superia Reala · Independent RGB curve (no upstream arrays)
+Kodak Portra 160NC · Independent RGB curve (no upstream arrays)
+Kodak Portra 160VC · Independent RGB curve (no upstream arrays)
+Kodak Portra 400NC · Independent RGB curve (no upstream arrays)
+Kodak Portra 400VC · Independent RGB curve (no upstream arrays)
+Kodak Ektachrome 100 · https://github.com/JamesQiu2005/SpektraLab/blob/9eb06d8cedc3edeeb27d9cb3e47f73b101aa342b/engine/resources/profiles/kodak_ektachrome_100.json
+Kodak Kodachrome 64 · https://github.com/JamesQiu2005/SpektraLab/blob/9eb06d8cedc3edeeb27d9cb3e47f73b101aa342b/engine/resources/profiles/kodak_kodachrome_64.json
+Fujifilm Provia 100F · https://github.com/JamesQiu2005/SpektraLab/blob/9eb06d8cedc3edeeb27d9cb3e47f73b101aa342b/engine/resources/profiles/fujifilm_provia_100f.json
+Fujifilm Velvia 100 · https://github.com/JamesQiu2005/SpektraLab/blob/9eb06d8cedc3edeeb27d9cb3e47f73b101aa342b/engine/resources/profiles/fujifilm_velvia_100.json
+Fujifilm Velvia 50 · Independent RGB curve (no upstream arrays)
+Fujifilm Astia 100F · Independent RGB curve (no upstream arrays)
+Kodak Vision3 50D · https://github.com/JamesQiu2005/SpektraLab/blob/9eb06d8cedc3edeeb27d9cb3e47f73b101aa342b/engine/resources/profiles/kodak_vision3_50d.json
+Kodak Vision3 200T · https://github.com/JamesQiu2005/SpektraLab/blob/9eb06d8cedc3edeeb27d9cb3e47f73b101aa342b/engine/resources/profiles/kodak_vision3_200t.json
+Kodak Vision3 250D · https://github.com/JamesQiu2005/SpektraLab/blob/9eb06d8cedc3edeeb27d9cb3e47f73b101aa342b/engine/resources/profiles/kodak_vision3_250d.json
+Kodak Vision3 500T · https://github.com/JamesQiu2005/SpektraLab/blob/9eb06d8cedc3edeeb27d9cb3e47f73b101aa342b/engine/resources/profiles/kodak_vision3_500t.json
+Kodak Verita 200D · https://github.com/JamesQiu2005/SpektraLab/blob/9eb06d8cedc3edeeb27d9cb3e47f73b101aa342b/engine/resources/profiles/kodak_verita_200d.json
+Kodak Tri-X 400 · https://github.com/JamesQiu2005/SpektraLab/blob/9eb06d8cedc3edeeb27d9cb3e47f73b101aa342b/engine/resources_product/profiles/kodak_tri_x_400.json
+Kodak T-Max 100 · https://github.com/JamesQiu2005/SpektraLab/blob/9eb06d8cedc3edeeb27d9cb3e47f73b101aa342b/engine/resources_product/profiles/kodak_tmax_100.json
+Fujifilm Neopan 100 Acros II · https://github.com/JamesQiu2005/SpektraLab/blob/9eb06d8cedc3edeeb27d9cb3e47f73b101aa342b/engine/resources_product/profiles/fujifilm_neopan_acros_100_ii.json
+Ilford HP5 Plus 400 · https://github.com/JamesQiu2005/SpektraLab/blob/9eb06d8cedc3edeeb27d9cb3e47f73b101aa342b/engine/resources_product/profiles/ilford_hp5_plus_400.json
