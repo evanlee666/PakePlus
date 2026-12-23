@@ -1,0 +1,18 @@
+片边 3.0.0 · 数字暗房
+
+Open Raw Editor 0.21.0 (MIT), Copyright (c) 2026 Joel Thoms.
+https://github.com/joelnet/open.raweditor.io/tree/9ce52c8aefd9f7586aeb3d6b9a9626a42095f426
+Includes the tone pipeline, WebGL renderer, curve and histogram, spatial
+processing, EXIF helpers and TIFF encoder. Global color wheel added in the
+preview and export paths. See open-raw-editor.LICENSE.txt.
+
+libraw-wasm-nothread 1.6.0-nothread.1 (ISC), ybouane and contributors,
+Oscar Gallego Ruiz. See libraw-wasm.LICENSE.txt.
+https://github.com/garbarok/libraw-wasm-nothread
+https://registry.npmjs.org/libraw-wasm-nothread/-/libraw-wasm-nothread-1.6.0-nothread.1.tgz
+
+LibRaw 0.22.1, CDDL 1.0 option. Unmodified library source available at
+https://github.com/LibRaw/LibRaw/archive/refs/tags/0.22.1.tar.gz
+See libraw.COPYRIGHT.txt and libraw.CDDL.txt.
+Little CMS 2.19.1 (MIT), see lcms2.LICENSE.txt.
+https://github.com/mm2/Little-CMS/tree/lcms2.19.1
